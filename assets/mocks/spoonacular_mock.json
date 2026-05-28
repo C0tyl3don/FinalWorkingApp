@@ -1,0 +1,1465 @@
+{
+    "results": [
+        {
+            "id": 637996,
+            "image": "https://img.spoonacular.com/recipes/637996-312x231.jpg",
+            "imageType": "jpg",
+            "title": "Chicken Brown \"Fried\" Rice",
+            "readyInMinutes": 45,
+            "servings": 5,
+            "sourceUrl": "https://www.foodista.com/recipe/ZBZ7SBV2/chicken-brown-fried-rice",
+            "vegetarian": false,
+            "vegan": false,
+            "glutenFree": true,
+            "dairyFree": true,
+            "veryHealthy": false,
+            "cheap": false,
+            "veryPopular": false,
+            "sustainable": false,
+            "lowFodmap": false,
+            "weightWatcherSmartPoints": 11,
+            "gaps": "no",
+            "preparationMinutes": null,
+            "cookingMinutes": null,
+            "aggregateLikes": 1,
+            "healthScore": 24.0,
+            "creditsText": "foodista.com",
+            "license": null,
+            "sourceName": "foodista.com",
+            "pricePerServing": 134.23,
+            "extendedIngredients": [
+                {
+                    "id": 20040,
+                    "aisle": "Pasta and Rice",
+                    "image": "uncooked-brown-rice.png",
+                    "consistency": "SOLID",
+                    "name": "brown rice",
+                    "nameClean": "brown rice",
+                    "original": "2 cups uncooked brown rice",
+                    "originalName": "uncooked brown rice",
+                    "amount": 2.0,
+                    "unit": "cups",
+                    "meta": [
+                        "uncooked"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 2.0,
+                            "unitShort": "cups",
+                            "unitLong": "cups"
+                        },
+                        "metric": {
+                            "amount": 380.0,
+                            "unitShort": "g",
+                            "unitLong": "grams"
+                        }
+                    }
+                },
+                {
+                    "id": 11124,
+                    "aisle": "Produce",
+                    "image": "sliced-carrot.png",
+                    "consistency": "SOLID",
+                    "name": "carrots",
+                    "nameClean": "carrots",
+                    "original": "2 carrots, peeled and small dice",
+                    "originalName": "carrots, peeled and small dice",
+                    "amount": 2.0,
+                    "unit": "small",
+                    "meta": [
+                        "peeled"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 2.0,
+                            "unitShort": "small",
+                            "unitLong": "smalls"
+                        },
+                        "metric": {
+                            "amount": 2.0,
+                            "unitShort": "small",
+                            "unitLong": "smalls"
+                        }
+                    }
+                },
+                {
+                    "id": 7961,
+                    "aisle": "Meat",
+                    "image": "deli-turkey.jpg",
+                    "consistency": "SOLID",
+                    "name": "chicken breast",
+                    "nameClean": "chicken breast",
+                    "original": "4 cooked thin sliced chicken breast, diced",
+                    "originalName": "cooked thin sliced chicken breast, diced",
+                    "amount": 4.0,
+                    "unit": "",
+                    "meta": [
+                        "diced",
+                        "cooked",
+                        "sliced",
+                        "thin"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 4.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        },
+                        "metric": {
+                            "amount": 4.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        }
+                    }
+                },
+                {
+                    "id": 1123,
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "image": "egg.png",
+                    "consistency": "SOLID",
+                    "name": "eggs",
+                    "nameClean": "eggs",
+                    "original": "3 eggs",
+                    "originalName": "eggs",
+                    "amount": 3.0,
+                    "unit": "",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 3.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        },
+                        "metric": {
+                            "amount": 3.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        }
+                    }
+                },
+                {
+                    "id": 10211215,
+                    "aisle": "Produce",
+                    "image": "garlic.jpg",
+                    "consistency": "SOLID",
+                    "name": "garlic cloves",
+                    "nameClean": "garlic cloves",
+                    "original": "5 garlic cloves, sliced",
+                    "originalName": "garlic cloves, sliced",
+                    "amount": 5.0,
+                    "unit": "",
+                    "meta": [
+                        "sliced"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 5.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        },
+                        "metric": {
+                            "amount": 5.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        }
+                    }
+                },
+                {
+                    "id": 4053,
+                    "aisle": "Oil, Vinegar, Salad Dressing",
+                    "image": "olive-oil.jpg",
+                    "consistency": "LIQUID",
+                    "name": "olive oil",
+                    "nameClean": "olive oil",
+                    "original": "2 Tbsp olive oil",
+                    "originalName": "olive oil",
+                    "amount": 2.0,
+                    "unit": "Tbsp",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 2.0,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        },
+                        "metric": {
+                            "amount": 2.0,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        }
+                    }
+                },
+                {
+                    "id": 11304,
+                    "aisle": "Produce",
+                    "image": "peas.jpg",
+                    "consistency": "SOLID",
+                    "name": "peas",
+                    "nameClean": "peas",
+                    "original": "10 oz pkg frozen peas",
+                    "originalName": "pkg frozen peas",
+                    "amount": 10.0,
+                    "unit": "oz",
+                    "meta": [
+                        "frozen"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 10.0,
+                            "unitShort": "oz",
+                            "unitLong": "ounces"
+                        },
+                        "metric": {
+                            "amount": 283.495,
+                            "unitShort": "g",
+                            "unitLong": "grams"
+                        }
+                    }
+                },
+                {
+                    "id": 9266,
+                    "aisle": "Produce",
+                    "image": "pineapple.jpg",
+                    "consistency": "SOLID",
+                    "name": "pineapple",
+                    "nameClean": "pineapple",
+                    "original": "1 1/2 cups chopped fresh pineapple",
+                    "originalName": "chopped fresh pineapple",
+                    "amount": 1.5,
+                    "unit": "cups",
+                    "meta": [
+                        "fresh",
+                        "chopped"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 1.5,
+                            "unitShort": "cups",
+                            "unitLong": "cups"
+                        },
+                        "metric": {
+                            "amount": 247.5,
+                            "unitShort": "g",
+                            "unitLong": "grams"
+                        }
+                    }
+                },
+                {
+                    "id": 16424,
+                    "aisle": "Condiments",
+                    "image": "soy-sauce.jpg",
+                    "consistency": "LIQUID",
+                    "name": "reduced sodium soy sauce",
+                    "nameClean": "reduced sodium soy sauce",
+                    "original": "3/4 cup reduced sodium soy sauce",
+                    "originalName": "reduced sodium soy sauce",
+                    "amount": 0.75,
+                    "unit": "cup",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 0.75,
+                            "unitShort": "cups",
+                            "unitLong": "cups"
+                        },
+                        "metric": {
+                            "amount": 191.25,
+                            "unitShort": "ml",
+                            "unitLong": "milliliters"
+                        }
+                    }
+                }
+            ],
+            "summary": "Chicken Brown \"Fried\" Rice could be just the <b>gluten free and dairy free</b> recipe you've been looking for. This main course has <b>468 calories</b>, <b>16g of protein</b>, and <b>11g of fat</b> per serving. This recipe serves 5 and costs $1.34 per serving. Head to the store and pick up olive oil, reduced sodium soy sauce, chicken breast, and a few other things to make it today. It is brought to you by Foodista. 1 person were glad they tried this recipe. From preparation to the plate, this recipe takes approximately <b>45 minutes</b>. Taking all factors into account, this recipe <b>earns a spoonacular score of 83%</b>, which is excellent. Similar recipes are <a href=\"https://spoonacular.com/recipes/chicken-brown-fried-rice-1300957\">Chicken Brown \"Fried\" Rice</a>, <a href=\"https://spoonacular.com/recipes/chicken-brown-fried-rice-1214543\">Chicken Brown \"Fried\" Rice</a>, and <a href=\"https://spoonacular.com/recipes/brown-fried-rice-with-chicken-and-vegetables-483753\">Brown Fried Rice with Chicken and Vegetables</a>.",
+            "cuisines": [],
+            "dishTypes": [
+                "lunch",
+                "main course",
+                "main dish",
+                "dinner"
+            ],
+            "diets": [
+                "gluten free",
+                "dairy free"
+            ],
+            "occasions": [],
+            "analyzedInstructions": [
+                {
+                    "name": "",
+                    "steps": [
+                        {
+                            "number": 1,
+                            "step": "Cook the rice according to the package directions, drain and set aside.In a large saute pan, over medium heat, add the olive oil. *If you need to cook the chicken, dice it up and toss in now. Cook for just a few minutes before continuing with the recipe*",
+                            "ingredients": [
+                                {
+                                    "id": 4053,
+                                    "name": "olive oil",
+                                    "localizedName": "olive oil",
+                                    "image": "olive-oil.jpg"
+                                },
+                                {
+                                    "id": 0,
+                                    "name": "chicken",
+                                    "localizedName": "chicken",
+                                    "image": "https://spoonacular.com/cdn/ingredients_100x100/whole-chicken.jpg"
+                                },
+                                {
+                                    "id": 20444,
+                                    "name": "rice",
+                                    "localizedName": "rice",
+                                    "image": "uncooked-white-rice.png"
+                                }
+                            ],
+                            "equipment": [
+                                {
+                                    "id": 404645,
+                                    "name": "frying pan",
+                                    "localizedName": "frying pan",
+                                    "image": "https://spoonacular.com/cdn/equipment_100x100/pan.png"
+                                }
+                            ]
+                        },
+                        {
+                            "number": 2,
+                            "step": "Add in the garlic and carrots and cook until the carrots are softened.Crack the eggs into the pan and mix in with the veg. Once the egg is cooked through, add in the diced chicken. Allow the chicken to warm through a bit.Stir in the cooked rice and pineapple.",
+                            "ingredients": [
+                                {
+                                    "id": 10220445,
+                                    "name": "cooked rice",
+                                    "localizedName": "cooked rice",
+                                    "image": "uncooked-white-rice.png"
+                                },
+                                {
+                                    "id": 9266,
+                                    "name": "pineapple",
+                                    "localizedName": "pineapple",
+                                    "image": "https://spoonacular.com/cdn/ingredients_100x100/pineapple.jpg"
+                                },
+                                {
+                                    "id": 11124,
+                                    "name": "carrot",
+                                    "localizedName": "carrot",
+                                    "image": "sliced-carrot.png"
+                                },
+                                {
+                                    "id": 0,
+                                    "name": "chicken",
+                                    "localizedName": "chicken",
+                                    "image": "https://spoonacular.com/cdn/ingredients_100x100/whole-chicken.jpg"
+                                },
+                                {
+                                    "id": 11215,
+                                    "name": "garlic",
+                                    "localizedName": "garlic",
+                                    "image": "garlic.png"
+                                },
+                                {
+                                    "id": 1123,
+                                    "name": "egg",
+                                    "localizedName": "egg",
+                                    "image": "egg.png"
+                                }
+                            ],
+                            "equipment": [
+                                {
+                                    "id": 404645,
+                                    "name": "frying pan",
+                                    "localizedName": "frying pan",
+                                    "image": "https://spoonacular.com/cdn/equipment_100x100/pan.png"
+                                }
+                            ]
+                        },
+                        {
+                            "number": 3,
+                            "step": "Add in the soy sauce and peas. Cook until all the ingredients are warmed through, about 5-8 minutes.",
+                            "ingredients": [
+                                {
+                                    "id": 16124,
+                                    "name": "soy sauce",
+                                    "localizedName": "soy sauce",
+                                    "image": "soy-sauce.jpg"
+                                },
+                                {
+                                    "id": 11304,
+                                    "name": "peas",
+                                    "localizedName": "peas",
+                                    "image": "peas.jpg"
+                                }
+                            ],
+                            "equipment": [],
+                            "length": {
+                                "number": 8,
+                                "unit": "minutes"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "language": "en",
+            "spoonacularScore": 71.98054504394531,
+            "spoonacularSourceUrl": "https://spoonacular.com/chicken-brown-fried-rice-637996",
+            "usedIngredientCount": 0,
+            "missedIngredientCount": 8,
+            "missedIngredients": [
+                {
+                    "id": 20040,
+                    "amount": 2.0,
+                    "unit": "cups",
+                    "unitLong": "cups",
+                    "unitShort": "cup",
+                    "aisle": "Pasta and Rice",
+                    "name": "brown rice",
+                    "original": "2 cups uncooked brown rice",
+                    "originalName": "uncooked brown rice",
+                    "meta": [
+                        "uncooked"
+                    ],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/uncooked-brown-rice.png"
+                },
+                {
+                    "id": 11124,
+                    "amount": 2.0,
+                    "unit": "small",
+                    "unitLong": "smalls",
+                    "unitShort": "small",
+                    "aisle": "Produce",
+                    "name": "carrots",
+                    "original": "2 carrots, peeled and small dice",
+                    "originalName": "carrots, peeled and small dice",
+                    "meta": [
+                        "peeled"
+                    ],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/sliced-carrot.png"
+                },
+                {
+                    "id": 7961,
+                    "amount": 4.0,
+                    "unit": "",
+                    "unitLong": "",
+                    "unitShort": "",
+                    "aisle": "Meat",
+                    "name": "chicken breast",
+                    "original": "4 cooked thin sliced chicken breast, diced",
+                    "originalName": "cooked thin sliced chicken breast, diced",
+                    "meta": [
+                        "diced",
+                        "cooked",
+                        "sliced",
+                        "thin"
+                    ],
+                    "extendedName": "cooked diced chicken breast",
+                    "image": "https://img.spoonacular.com/ingredients_100x100/deli-turkey.jpg"
+                },
+                {
+                    "id": 1123,
+                    "amount": 3.0,
+                    "unit": "",
+                    "unitLong": "",
+                    "unitShort": "",
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "name": "eggs",
+                    "original": "3 eggs",
+                    "originalName": "eggs",
+                    "meta": [],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/egg.png"
+                },
+                {
+                    "id": 10211215,
+                    "amount": 5.0,
+                    "unit": "",
+                    "unitLong": "",
+                    "unitShort": "",
+                    "aisle": "Produce",
+                    "name": "garlic cloves",
+                    "original": "5 garlic cloves, sliced",
+                    "originalName": "garlic cloves, sliced",
+                    "meta": [
+                        "sliced"
+                    ],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/garlic.jpg"
+                },
+                {
+                    "id": 11304,
+                    "amount": 10.0,
+                    "unit": "oz",
+                    "unitLong": "ounces",
+                    "unitShort": "oz",
+                    "aisle": "Produce",
+                    "name": "peas",
+                    "original": "10 oz pkg frozen peas",
+                    "originalName": "pkg frozen peas",
+                    "meta": [
+                        "frozen"
+                    ],
+                    "extendedName": "frozen peas",
+                    "image": "https://img.spoonacular.com/ingredients_100x100/peas.jpg"
+                },
+                {
+                    "id": 9266,
+                    "amount": 1.5,
+                    "unit": "cups",
+                    "unitLong": "cups",
+                    "unitShort": "cup",
+                    "aisle": "Produce",
+                    "name": "pineapple",
+                    "original": "1 1/2 cups chopped fresh pineapple",
+                    "originalName": "chopped fresh pineapple",
+                    "meta": [
+                        "fresh",
+                        "chopped"
+                    ],
+                    "extendedName": "fresh pineapple",
+                    "image": "https://img.spoonacular.com/ingredients_100x100/pineapple.jpg"
+                },
+                {
+                    "id": 16424,
+                    "amount": 0.75,
+                    "unit": "cup",
+                    "unitLong": "cups",
+                    "unitShort": "cup",
+                    "aisle": "Condiments",
+                    "name": "reduced sodium soy sauce",
+                    "original": "3/4 cup reduced sodium soy sauce",
+                    "originalName": "reduced sodium soy sauce",
+                    "meta": [],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/soy-sauce.jpg"
+                }
+            ],
+            "likes": 0,
+            "usedIngredients": [],
+            "unusedIngredients": []
+        },
+        {
+            "id": 653234,
+            "image": "https://img.spoonacular.com/recipes/653234-312x231.jpg",
+            "imageType": "jpg",
+            "title": "Noodle Kugel with Pineapple-Gluten free, Dairy Free",
+            "readyInMinutes": 45,
+            "servings": 24,
+            "sourceUrl": "https://www.foodista.com/recipe/HTFV4L38/noodle-kugel-with-pineapple-gluten-free-dairy-free",
+            "vegetarian": false,
+            "vegan": false,
+            "glutenFree": false,
+            "dairyFree": true,
+            "veryHealthy": false,
+            "cheap": false,
+            "veryPopular": false,
+            "sustainable": false,
+            "lowFodmap": false,
+            "weightWatcherSmartPoints": 12,
+            "gaps": "no",
+            "preparationMinutes": null,
+            "cookingMinutes": null,
+            "aggregateLikes": 3,
+            "healthScore": 3.0,
+            "creditsText": "Foodista.com – The Cooking Encyclopedia Everyone Can Edit",
+            "license": "CC BY 3.0",
+            "sourceName": "Foodista",
+            "pricePerServing": 82.89,
+            "extendedIngredients": [
+                {
+                    "id": 11320420,
+                    "aisle": "Pasta and Rice",
+                    "image": "fusilli.jpg",
+                    "consistency": "SOLID",
+                    "name": "spiral rice pasta",
+                    "nameClean": "spiral rice pasta",
+                    "original": "1 16 ounce package spiral gluten free rice pasta",
+                    "originalName": "package spiral gluten free rice pasta",
+                    "amount": 16.0,
+                    "unit": "ounce",
+                    "meta": [
+                        "gluten free"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 16.0,
+                            "unitShort": "oz",
+                            "unitLong": "ounces"
+                        },
+                        "metric": {
+                            "amount": 453.592,
+                            "unitShort": "g",
+                            "unitLong": "grams"
+                        }
+                    }
+                },
+                {
+                    "id": 1029354,
+                    "aisle": "Canned and Jarred",
+                    "image": "pineapple-with-can.png",
+                    "consistency": "SOLID",
+                    "name": "pineapple chunks",
+                    "nameClean": "pineapple chunks",
+                    "original": "1 can pineapple chunks, drained",
+                    "originalName": "pineapple chunks, drained",
+                    "amount": 1.0,
+                    "unit": "can",
+                    "meta": [
+                        "drained"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 1.0,
+                            "unitShort": "can",
+                            "unitLong": "can"
+                        },
+                        "metric": {
+                            "amount": 1.0,
+                            "unitShort": "can",
+                            "unitLong": "can"
+                        }
+                    }
+                },
+                {
+                    "id": 12118,
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "image": "coconut-milk.png",
+                    "consistency": "LIQUID",
+                    "name": "vanilla coconut milk or",
+                    "nameClean": "vanilla coconut milk or",
+                    "original": "1 1/2 cups vanilla coconut milk or unsweetened (I use So Delicious brand)",
+                    "originalName": "vanilla coconut milk or unsweetened (I use So Delicious brand)",
+                    "amount": 1.5,
+                    "unit": "cups",
+                    "meta": [
+                        "unsweetened",
+                        "(I use So Delicious brand)"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 1.5,
+                            "unitShort": "cups",
+                            "unitLong": "cups"
+                        },
+                        "metric": {
+                            "amount": 339.0,
+                            "unitShort": "ml",
+                            "unitLong": "milliliters"
+                        }
+                    }
+                },
+                {
+                    "id": 98976,
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "image": "fluid-cream.jpg",
+                    "consistency": "SOLID",
+                    "name": "coconut creamer",
+                    "nameClean": "coconut creamer",
+                    "original": "1/2 cup coconut creamer (I use So Delicious brand)",
+                    "originalName": "coconut creamer (I use So Delicious brand)",
+                    "amount": 0.5,
+                    "unit": "cup",
+                    "meta": [
+                        "(I use So Delicious brand)"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 0.5,
+                            "unitShort": "cups",
+                            "unitLong": "cups"
+                        },
+                        "metric": {
+                            "amount": 118.294,
+                            "unitShort": "ml",
+                            "unitLong": "milliliters"
+                        }
+                    }
+                },
+                {
+                    "id": 4584,
+                    "aisle": "Oil, Vinegar, Salad Dressing",
+                    "image": "vegetable-oil.jpg",
+                    "consistency": "LIQUID",
+                    "name": "sunflower oil",
+                    "nameClean": "sunflower oil",
+                    "original": "4 tablespoons sunflower oil",
+                    "originalName": "sunflower oil",
+                    "amount": 4.0,
+                    "unit": "tablespoons",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 4.0,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        },
+                        "metric": {
+                            "amount": 4.0,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        }
+                    }
+                },
+                {
+                    "id": 1125,
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "image": "egg-yolk.jpg",
+                    "consistency": "SOLID",
+                    "name": "egg yolks",
+                    "nameClean": "egg yolks",
+                    "original": "10 egg yolks, beaten",
+                    "originalName": "egg yolks, beaten",
+                    "amount": 10.0,
+                    "unit": "",
+                    "meta": [
+                        "beaten"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 10.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        },
+                        "metric": {
+                            "amount": 10.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        }
+                    }
+                },
+                {
+                    "id": 19335,
+                    "aisle": "Baking",
+                    "image": "sugar-in-bowl.png",
+                    "consistency": "SOLID",
+                    "name": "xylitol - use sugar if not available",
+                    "nameClean": "xylitol - use sugar if not available",
+                    "original": "1/8 cup xylitol (I use Epic Dental brand, sold online) - use sugar if not available",
+                    "originalName": "xylitol (I use Epic Dental brand, sold online) - use sugar if not available",
+                    "amount": 0.125,
+                    "unit": "cup",
+                    "meta": [
+                        "(I use Epic Dental brand, sold online)"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 0.125,
+                            "unitShort": "cups",
+                            "unitLong": "cups"
+                        },
+                        "metric": {
+                            "amount": 25.0,
+                            "unitShort": "g",
+                            "unitLong": "grams"
+                        }
+                    }
+                },
+                {
+                    "id": 10719335,
+                    "aisle": "Baking",
+                    "image": "sugar-in-bowl.png",
+                    "consistency": "SOLID",
+                    "name": "evaporated cane sugar",
+                    "nameClean": "evaporated cane sugar",
+                    "original": "1/8 cup evaporated cane sugar",
+                    "originalName": "evaporated cane sugar",
+                    "amount": 0.125,
+                    "unit": "cup",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 0.125,
+                            "unitShort": "cups",
+                            "unitLong": "cups"
+                        },
+                        "metric": {
+                            "amount": 25.0,
+                            "unitShort": "g",
+                            "unitLong": "grams"
+                        }
+                    }
+                },
+                {
+                    "id": 1012010,
+                    "aisle": "Spices and Seasonings",
+                    "image": "cinnamon.jpg",
+                    "consistency": "SOLID",
+                    "name": "ground cinnamon",
+                    "nameClean": "ground cinnamon",
+                    "original": "1 1/2 teaspoons ground cinnamon",
+                    "originalName": "ground cinnamon",
+                    "amount": 1.5,
+                    "unit": "teaspoons",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 1.5,
+                            "unitShort": "tsps",
+                            "unitLong": "teaspoons"
+                        },
+                        "metric": {
+                            "amount": 1.5,
+                            "unitShort": "tsps",
+                            "unitLong": "teaspoons"
+                        }
+                    }
+                },
+                {
+                    "id": 2025,
+                    "aisle": "Spices and Seasonings",
+                    "image": "ground-nutmeg.jpg",
+                    "consistency": "SOLID",
+                    "name": "ground nutmeg",
+                    "nameClean": "ground nutmeg",
+                    "original": "1/2 teaspoon ground nutmeg",
+                    "originalName": "ground nutmeg",
+                    "amount": 0.5,
+                    "unit": "teaspoon",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 0.5,
+                            "unitShort": "tsps",
+                            "unitLong": "teaspoons"
+                        },
+                        "metric": {
+                            "amount": 0.5,
+                            "unitShort": "tsps",
+                            "unitLong": "teaspoons"
+                        }
+                    }
+                },
+                {
+                    "id": 1082047,
+                    "aisle": "Spices and Seasonings",
+                    "image": "salt.jpg",
+                    "consistency": "SOLID",
+                    "name": "kosher salt",
+                    "nameClean": "kosher salt",
+                    "original": "2 tablespoons kosher salt, boiling pasta",
+                    "originalName": "kosher salt, boiling pasta",
+                    "amount": 2.0,
+                    "unit": "tablespoons",
+                    "meta": [
+                        "boiling"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 2.0,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        },
+                        "metric": {
+                            "amount": 2.0,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        }
+                    }
+                },
+                {
+                    "id": 18139,
+                    "aisle": "Bakery/Bread",
+                    "image": "plain-cupcake.jpg",
+                    "consistency": "SOLID",
+                    "name": "cupcake liners",
+                    "nameClean": "cupcake liners",
+                    "original": "24 cupcake liners",
+                    "originalName": "cupcake liners",
+                    "amount": 24.0,
+                    "unit": "",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 24.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        },
+                        "metric": {
+                            "amount": 24.0,
+                            "unitShort": "",
+                            "unitLong": ""
+                        }
+                    }
+                },
+                {
+                    "id": 2010,
+                    "aisle": "Spices and Seasonings",
+                    "image": "cinnamon.jpg",
+                    "consistency": "SOLID",
+                    "name": "cinnamon",
+                    "nameClean": "cinnamon",
+                    "original": "1 teaspoon cinnamon",
+                    "originalName": "cinnamon",
+                    "amount": 1.0,
+                    "unit": "teaspoon",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 1.0,
+                            "unitShort": "tsp",
+                            "unitLong": "teaspoon"
+                        },
+                        "metric": {
+                            "amount": 1.0,
+                            "unitShort": "tsp",
+                            "unitLong": "teaspoon"
+                        }
+                    }
+                },
+                {
+                    "id": 10719335,
+                    "aisle": "Baking",
+                    "image": "sugar-in-bowl.png",
+                    "consistency": "SOLID",
+                    "name": "evaporated cane sugar",
+                    "nameClean": "evaporated cane sugar",
+                    "original": "2 tablespoons evaporated cane sugar",
+                    "originalName": "evaporated cane sugar",
+                    "amount": 2.0,
+                    "unit": "tablespoons",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 2.0,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        },
+                        "metric": {
+                            "amount": 2.0,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        }
+                    }
+                },
+                {
+                    "id": 4673,
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "image": "light-buttery-spread.png",
+                    "consistency": "SOLID",
+                    "name": "earth balance soy free margarine",
+                    "nameClean": "earth balance soy free margarine",
+                    "original": "1/2 tablespoon Earth Balance Soy Free Margarine",
+                    "originalName": "Earth Balance Soy Free Margarine",
+                    "amount": 0.5,
+                    "unit": "tablespoon",
+                    "meta": [],
+                    "measures": {
+                        "us": {
+                            "amount": 0.5,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        },
+                        "metric": {
+                            "amount": 0.5,
+                            "unitShort": "Tbsps",
+                            "unitLong": "Tbsps"
+                        }
+                    }
+                },
+                {
+                    "id": 20090,
+                    "aisle": "Health Foods",
+                    "image": "brown-flour.jpg",
+                    "consistency": "SOLID",
+                    "name": "brown rice flour",
+                    "nameClean": "brown rice flour",
+                    "original": "1/2 brown rice flour (I use Bob's Red Mill)",
+                    "originalName": "brown rice flour (I use Bob's Red Mill)",
+                    "amount": 0.5,
+                    "unit": "",
+                    "meta": [
+                        "red",
+                        "(I use Bob's Mill)"
+                    ],
+                    "measures": {
+                        "us": {
+                            "amount": 0.5,
+                            "unitShort": "",
+                            "unitLong": ""
+                        },
+                        "metric": {
+                            "amount": 0.5,
+                            "unitShort": "",
+                            "unitLong": ""
+                        }
+                    }
+                }
+            ],
+            "summary": "The recipe Noodle Kugel with Pineapple-Gluten free, Dairy Free can be made <b>in roughly 45 minutes</b>. This recipe makes 24 servings with <b>328 calories</b>, <b>6g of protein</b>, and <b>13g of fat</b> each. For <b>83 cents per serving</b>, this recipe <b>covers 7%</b> of your daily requirements of vitamins and minerals. It is a <b>very affordable</b> recipe for fans of Jewish food. 3 people were impressed by this recipe. It is brought to you by Foodista. It can be enjoyed any time, but it is especially good for <b>Hanukkah</b>. If you have brown rice flour, earth balance soy free margarine, vanilla coconut milk or, and a few other ingredients on hand, you can make it. It is a good option if you're following a <b>dairy free</b> diet. It works well as a hor d'oeuvre. With a spoonacular <b>score of 29%</b>, this dish is not so amazing. Similar recipes are <a href=\"https://spoonacular.com/recipes/thousand-island-dressing-gluten-free-corn-free-dairy-free-soy-free-nut-free-gum-free-and-refined-sugar-free-512186\">Thousand Island Dressing (Gluten-Free, Corn-Free, Dairy-Free, Soy-Free, Nut-Free, Gum-Free and Refined Sugar-Free)</a>, <a href=\"https://spoonacular.com/recipes/gluten-free-dairy-free-tuna-noodle-casserole-from-scratch-543245\">Gluten Free & Dairy Free Tuna Noodle Casserole from Scratch</a>, and <a href=\"https://spoonacular.com/recipes/creamy-chicken-noodle-casserole-gluten-free-dairy-free-1668367\">Creamy Chicken Noodle Casserole (Gluten-Free, Dairy-Free)</a>.",
+            "cuisines": [
+                "Jewish"
+            ],
+            "dishTypes": [
+                "antipasti",
+                "starter",
+                "snack",
+                "appetizer",
+                "antipasto",
+                "hor d'oeuvre"
+            ],
+            "diets": [
+                "dairy free"
+            ],
+            "occasions": [
+                "hanukkah"
+            ],
+            "analyzedInstructions": [
+                {
+                    "name": "",
+                    "steps": [
+                        {
+                            "number": 1,
+                            "step": "Preheat the oven temperature to 350 degrees F",
+                            "ingredients": [],
+                            "equipment": [
+                                {
+                                    "id": 404784,
+                                    "name": "oven",
+                                    "localizedName": "oven",
+                                    "image": "https://spoonacular.com/cdn/equipment_100x100/oven.jpg",
+                                    "temperature": {
+                                        "number": 350.0,
+                                        "unit": "Fahrenheit"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "number": 2,
+                            "step": "Fill a medium stockpot with water set over high heat.  When water boils add 2 tablespoons kosher salt, then add pasta, stir well to prevent sticking.",
+                            "ingredients": [
+                                {
+                                    "id": 1082047,
+                                    "name": "kosher salt",
+                                    "localizedName": "kosher salt",
+                                    "image": "salt.jpg"
+                                },
+                                {
+                                    "id": 20420,
+                                    "name": "pasta",
+                                    "localizedName": "pasta",
+                                    "image": "https://spoonacular.com/cdn/ingredients_100x100/fusilli.jpg"
+                                },
+                                {
+                                    "id": 14412,
+                                    "name": "water",
+                                    "localizedName": "water",
+                                    "image": "water.png"
+                                }
+                            ],
+                            "equipment": [
+                                {
+                                    "id": 404752,
+                                    "name": "pot",
+                                    "localizedName": "pot",
+                                    "image": "https://spoonacular.com/cdn/equipment_100x100/stock-pot.jpg"
+                                }
+                            ]
+                        },
+                        {
+                            "number": 3,
+                            "step": "Stir occasionally, cook for 8-10 minutes.",
+                            "ingredients": [],
+                            "equipment": [],
+                            "length": {
+                                "number": 10,
+                                "unit": "minutes"
+                            }
+                        },
+                        {
+                            "number": 4,
+                            "step": "Let it sit in the water for a few minutes before transferring to a large glass, or heatproof bowl.",
+                            "ingredients": [
+                                {
+                                    "id": 14412,
+                                    "name": "water",
+                                    "localizedName": "water",
+                                    "image": "water.png"
+                                }
+                            ],
+                            "equipment": [
+                                {
+                                    "id": 404783,
+                                    "name": "bowl",
+                                    "localizedName": "bowl",
+                                    "image": "https://spoonacular.com/cdn/equipment_100x100/bowl.jpg"
+                                }
+                            ]
+                        },
+                        {
+                            "number": 5,
+                            "step": "Meanwhile prepare other ingredients.",
+                            "ingredients": [],
+                            "equipment": []
+                        },
+                        {
+                            "number": 6,
+                            "step": "Pasta should cool off a bit during your preparation of the other ingredients.",
+                            "ingredients": [
+                                {
+                                    "id": 20420,
+                                    "name": "pasta",
+                                    "localizedName": "pasta",
+                                    "image": "https://spoonacular.com/cdn/ingredients_100x100/fusilli.jpg"
+                                }
+                            ],
+                            "equipment": []
+                        },
+                        {
+                            "number": 7,
+                            "step": "Add coconut milk, creamer, pineapple, sugar, xylitol, cinnamon, nutmeg, oil, combine well.",
+                            "ingredients": [
+                                {
+                                    "id": 12118,
+                                    "name": "coconut milk",
+                                    "localizedName": "coconut milk",
+                                    "image": "coconut-milk.png"
+                                },
+                                {
+                                    "id": 9266,
+                                    "name": "pineapple",
+                                    "localizedName": "pineapple",
+                                    "image": "https://spoonacular.com/cdn/ingredients_100x100/pineapple.jpg"
+                                },
+                                {
+                                    "id": 2010,
+                                    "name": "cinnamon",
+                                    "localizedName": "cinnamon",
+                                    "image": "https://spoonacular.com/cdn/ingredients_100x100/cinnamon.jpg"
+                                },
+                                {
+                                    "id": 0,
+                                    "name": "coffee creamer",
+                                    "localizedName": "coffee creamer",
+                                    "image": ""
+                                },
+                                {
+                                    "id": 99005,
+                                    "name": "xylitol",
+                                    "localizedName": "xylitol",
+                                    "image": "sugar-in-bowl.png"
+                                },
+                                {
+                                    "id": 2025,
+                                    "name": "nutmeg",
+                                    "localizedName": "nutmeg",
+                                    "image": "ground-nutmeg.jpg"
+                                },
+                                {
+                                    "id": 19335,
+                                    "name": "sugar",
+                                    "localizedName": "sugar",
+                                    "image": "sugar-in-bowl.png"
+                                },
+                                {
+                                    "id": 4582,
+                                    "name": "cooking oil",
+                                    "localizedName": "cooking oil",
+                                    "image": "vegetable-oil.jpg"
+                                }
+                            ],
+                            "equipment": []
+                        },
+                        {
+                            "number": 8,
+                            "step": "Add egg yolks, stir to combine well.",
+                            "ingredients": [
+                                {
+                                    "id": 1125,
+                                    "name": "egg yolk",
+                                    "localizedName": "egg yolk",
+                                    "image": "egg-yolk.jpg"
+                                }
+                            ],
+                            "equipment": []
+                        },
+                        {
+                            "number": 9,
+                            "step": "Prepare the crumble.",
+                            "ingredients": [],
+                            "equipment": []
+                        },
+                        {
+                            "number": 10,
+                            "step": "Line 2 cupcake pans with cupcake liners.",
+                            "ingredients": [
+                                {
+                                    "id": 18139,
+                                    "name": "cupcakes",
+                                    "localizedName": "cupcakes",
+                                    "image": "plain-cupcake.jpg"
+                                }
+                            ],
+                            "equipment": [
+                                {
+                                    "id": 404676,
+                                    "name": "muffin liners",
+                                    "localizedName": "muffin liners",
+                                    "image": "https://spoonacular.com/cdn/equipment_100x100/muffin-or-cupcake-forms.png"
+                                }
+                            ]
+                        },
+                        {
+                            "number": 11,
+                            "step": "Add noodle mixture into the cupcake liners with a dry 1/4 cup measuring spoon, filling it over the top.",
+                            "ingredients": [
+                                {
+                                    "id": 18139,
+                                    "name": "cupcakes",
+                                    "localizedName": "cupcakes",
+                                    "image": "plain-cupcake.jpg"
+                                },
+                                {
+                                    "id": 20420,
+                                    "name": "pasta",
+                                    "localizedName": "pasta",
+                                    "image": "https://spoonacular.com/cdn/ingredients_100x100/fusilli.jpg"
+                                }
+                            ],
+                            "equipment": [
+                                {
+                                    "id": 404719,
+                                    "name": "measuring spoon",
+                                    "localizedName": "measuring spoon",
+                                    "image": "https://spoonacular.com/cdn/equipment_100x100/measuring-spoons.png"
+                                },
+                                {
+                                    "id": 404676,
+                                    "name": "muffin liners",
+                                    "localizedName": "muffin liners",
+                                    "image": "https://spoonacular.com/cdn/equipment_100x100/muffin-or-cupcake-forms.png"
+                                }
+                            ]
+                        },
+                        {
+                            "number": 12,
+                            "step": "Add any remaining liquid to each kugel that may look dry.",
+                            "ingredients": [],
+                            "equipment": []
+                        },
+                        {
+                            "number": 13,
+                            "step": "With your fingers, sprinkle  crumble over each (about 1/2 teaspoon for each).",
+                            "ingredients": [],
+                            "equipment": []
+                        },
+                        {
+                            "number": 14,
+                            "step": "Bake for 40-45 minutes.",
+                            "ingredients": [],
+                            "equipment": [
+                                {
+                                    "id": 404784,
+                                    "name": "oven",
+                                    "localizedName": "oven",
+                                    "image": "https://spoonacular.com/cdn/equipment_100x100/oven.jpg"
+                                }
+                            ],
+                            "length": {
+                                "number": 45,
+                                "unit": "minutes"
+                            }
+                        },
+                        {
+                            "number": 15,
+                            "step": "Cool for 10 minutes before removing from cupcake pans.",
+                            "ingredients": [
+                                {
+                                    "id": 18139,
+                                    "name": "cupcakes",
+                                    "localizedName": "cupcakes",
+                                    "image": "plain-cupcake.jpg"
+                                }
+                            ],
+                            "equipment": [],
+                            "length": {
+                                "number": 10,
+                                "unit": "minutes"
+                            }
+                        },
+                        {
+                            "number": 16,
+                            "step": "Remove liners before serving if you like.",
+                            "ingredients": [],
+                            "equipment": []
+                        },
+                        {
+                            "number": 17,
+                            "step": "Serve hot or warm.",
+                            "ingredients": [],
+                            "equipment": []
+                        }
+                    ]
+                }
+            ],
+            "language": "en",
+            "spoonacularScore": 39.2391242980957,
+            "spoonacularSourceUrl": "https://spoonacular.com/noodle-kugel-with-pineapple-gluten-free-dairy-free-653234",
+            "usedIngredientCount": 0,
+            "missedIngredientCount": 11,
+            "missedIngredients": [
+                {
+                    "id": 11320420,
+                    "amount": 16.0,
+                    "unit": "ounce",
+                    "unitLong": "ounces",
+                    "unitShort": "oz",
+                    "aisle": "Pasta and Rice",
+                    "name": "spiral rice pasta",
+                    "original": "1 16 ounce package spiral gluten free rice pasta",
+                    "originalName": "package spiral gluten free rice pasta",
+                    "meta": [
+                        "gluten free"
+                    ],
+                    "extendedName": "gluten free spiral rice pasta",
+                    "image": "https://img.spoonacular.com/ingredients_100x100/fusilli.jpg"
+                },
+                {
+                    "id": 1029354,
+                    "amount": 1.0,
+                    "unit": "can",
+                    "unitLong": "can",
+                    "unitShort": "can",
+                    "aisle": "Canned and Jarred",
+                    "name": "pineapple chunks",
+                    "original": "1 can pineapple chunks, drained",
+                    "originalName": "pineapple chunks, drained",
+                    "meta": [
+                        "drained"
+                    ],
+                    "extendedName": "canned pineapple chunks",
+                    "image": "https://img.spoonacular.com/ingredients_100x100/pineapple-with-can.png"
+                },
+                {
+                    "id": 12118,
+                    "amount": 1.5,
+                    "unit": "cups",
+                    "unitLong": "cups",
+                    "unitShort": "cup",
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "name": "vanilla coconut milk or",
+                    "original": "1 1/2 cups vanilla coconut milk or unsweetened (I use So Delicious brand)",
+                    "originalName": "vanilla coconut milk or unsweetened (I use So Delicious brand)",
+                    "meta": [
+                        "unsweetened",
+                        "(I use So Delicious brand)"
+                    ],
+                    "extendedName": "unsweetened vanilla coconut milk or",
+                    "image": "https://img.spoonacular.com/ingredients_100x100/coconut-milk.png"
+                },
+                {
+                    "id": 98976,
+                    "amount": 0.5,
+                    "unit": "cup",
+                    "unitLong": "cups",
+                    "unitShort": "cup",
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "name": "coconut creamer",
+                    "original": "1/2 cup coconut creamer (I use So Delicious brand)",
+                    "originalName": "coconut creamer (I use So Delicious brand)",
+                    "meta": [
+                        "(I use So Delicious brand)"
+                    ],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/fluid-cream.jpg"
+                },
+                {
+                    "id": 1125,
+                    "amount": 10.0,
+                    "unit": "",
+                    "unitLong": "",
+                    "unitShort": "",
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "name": "egg yolks",
+                    "original": "10 egg yolks, beaten",
+                    "originalName": "egg yolks, beaten",
+                    "meta": [
+                        "beaten"
+                    ],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/egg-yolk.jpg"
+                },
+                {
+                    "id": 1012010,
+                    "amount": 1.5,
+                    "unit": "teaspoons",
+                    "unitLong": "teaspoons",
+                    "unitShort": "tsp",
+                    "aisle": "Spices and Seasonings",
+                    "name": "ground cinnamon",
+                    "original": "1 1/2 teaspoons ground cinnamon",
+                    "originalName": "ground cinnamon",
+                    "meta": [],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/cinnamon.jpg"
+                },
+                {
+                    "id": 2025,
+                    "amount": 0.5,
+                    "unit": "teaspoon",
+                    "unitLong": "teaspoons",
+                    "unitShort": "tsp",
+                    "aisle": "Spices and Seasonings",
+                    "name": "ground nutmeg",
+                    "original": "1/2 teaspoon ground nutmeg",
+                    "originalName": "ground nutmeg",
+                    "meta": [],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/ground-nutmeg.jpg"
+                },
+                {
+                    "id": 18139,
+                    "amount": 24.0,
+                    "unit": "",
+                    "unitLong": "",
+                    "unitShort": "",
+                    "aisle": "Bakery/Bread",
+                    "name": "cupcake liners",
+                    "original": "24 cupcake liners",
+                    "originalName": "cupcake liners",
+                    "meta": [],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/plain-cupcake.jpg"
+                },
+                {
+                    "id": 2010,
+                    "amount": 1.0,
+                    "unit": "teaspoon",
+                    "unitLong": "teaspoon",
+                    "unitShort": "tsp",
+                    "aisle": "Spices and Seasonings",
+                    "name": "cinnamon",
+                    "original": "1 teaspoon cinnamon",
+                    "originalName": "cinnamon",
+                    "meta": [],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/cinnamon.jpg"
+                },
+                {
+                    "id": 4673,
+                    "amount": 0.5,
+                    "unit": "tablespoon",
+                    "unitLong": "tablespoons",
+                    "unitShort": "Tbsp",
+                    "aisle": "Milk, Eggs, Other Dairy",
+                    "name": "earth balance soy free margarine",
+                    "original": "1/2 tablespoon Earth Balance Soy Free Margarine",
+                    "originalName": "Earth Balance Soy Free Margarine",
+                    "meta": [],
+                    "image": "https://img.spoonacular.com/ingredients_100x100/light-buttery-spread.png"
+                },
+                {
+                    "id": 20090,
+                    "amount": 0.5,
+                    "unit": "",
+                    "unitLong": "",
+                    "unitShort": "",
+                    "aisle": "Health Foods",
+                    "name": "brown rice flour",
+                    "original": "1/2 brown rice flour (I use Bob's Red Mill)",
+                    "originalName": "brown rice flour (I use Bob's Red Mill)",
+                    "meta": [
+                        "red",
+                        "(I use Bob's Mill)"
+                    ],
+                    "extendedName": "red brown rice flour",
+                    "image": "https://img.spoonacular.com/ingredients_100x100/brown-flour.jpg"
+                }
+            ],
+            "likes": 0,
+            "usedIngredients": [],
+            "unusedIngredients": []
+        },
+        {
+            "Mockup" : "mockup error"
+        }
+    ],
+    "offset": 0,
+    "number": 2,
+    "totalResults": 67
+}
